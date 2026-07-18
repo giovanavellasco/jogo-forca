@@ -7,19 +7,19 @@ Um jogo da forca implementado em C, desenvolvido como projeto de aprendizado no 
 Esse é um jogo interativo de forca onde o computador escolhe uma palavra aleatória de um banco de dados e você tenta adivinhar qual é, letra por letra. Acerte todas as letras antes de ser enforcado!
 
 ### Regras do Jogo
-- 5 erros e você é enforcado 😅
+- 5 erros e você é enforcado 
 - Você ganha quando descobre todas as letras da palavra
 - As palavras são frutas e você pode adicionar novas palavras durante o jogo
 - Tudo em português!
 
 ## 🎯 Funcionalidades
 
-✅ Escolha aleatória de palavras do banco de dados  
-✅ Visualização animada da forca  
-✅ Contador de chutes dados  
-✅ Sistema de palavras ocultas (com _ )  
-✅ Possibilidade de adicionar novas palavras ao jogo  
-✅ Mensagens de vitória e derrota (com ASCII art!)  
+- Escolha aleatória de palavras do banco de dados  
+- Visualização animada da forca  
+- Contador de chutes dados  
+- Sistema de palavras ocultas (com _ )  
+- Possibilidade de adicionar novas palavras ao jogo  
+- Mensagens de vitória e derrota (com ASCII art!)  
 
 ## 🛠️ Tecnologia
 
